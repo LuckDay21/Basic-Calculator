@@ -2,8 +2,6 @@
 
 A high-end, modern web-based calculator with a state-of-the-art glassmorphic aesthetic. This project transforms a basic utility into a premium experience through smooth interactions, vibrant visuals, and high-precision logic.
 
-![Hero Image](src/assets/hero.png)
-
 ## ✨ Features
 
 - **Premium Glassmorphism**: Stunning frosted glass effect with vibrant, blurred background colors.
