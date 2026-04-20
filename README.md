@@ -25,16 +25,19 @@ A high-end, modern web-based calculator with a state-of-the-art glassmorphic aes
 ## 📦 Installation
 
 1. **Clone the repository**:
+
    ```bash
    git clone https://github.com/LuckDay21/basic-calculator.git
    ```
 
 2. **Navigate to the project directory**:
+
    ```bash
    cd basic-calculator
    ```
 
 3. **Install dependencies**:
+
    ```bash
    npm install
    ```
@@ -57,4 +60,4 @@ Contributions are welcome! Feel free to open an issue or submit a pull request f
 
 ---
 
-Built with ❤️ by [Antigravity](https://github.com/antigravity)
+Built with ❤️ by [LuckDay21](https://github.com/LuckDay21)
