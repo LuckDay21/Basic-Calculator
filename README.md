@@ -1,16 +1,60 @@
-# React + Vite
+# Basic Calculator | Premium Precision
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-end, modern web-based calculator with a state-of-the-art glassmorphic aesthetic. This project transforms a basic utility into a premium experience through smooth interactions, vibrant visuals, and high-precision logic.
 
-Currently, two official plugins are available:
+![Hero Image](src/assets/hero.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **Premium Glassmorphism**: Stunning frosted glass effect with vibrant, blurred background colors.
+- **Dynamic Logic**: Supports basic arithmetic (+, -, ×, ÷) and advanced operations (%, √, x²).
+- **History Log**: Persistent history of your last 10 calculations, accessible via a sliding sidebar.
+- **Micro-animations**: Powered by Framer Motion for tactile button feedback and smooth transitions.
+- **Power State**: A functional "Sleep/Online" mode to simulate real device behavior.
+- **Keyboard Support**: Full mapping for numpad and operation keys.
+- **Dark/Light Mode**: Auto-detects user preference with a manual toggle for the ultimate viewing experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Tech Stack
 
-## Expanding the ESLint configuration
+- **Framework**: [React 18+](https://reactjs.org/) (Vite)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Typography**: [Inter](https://fonts.google.com/specimen/Inter)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Installation
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/LuckDay21/basic-calculator.git
+   ```
+
+2. **Navigate to the project directory**:
+   ```bash
+   cd basic-calculator
+   ```
+
+3. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+4. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+## 🛠️ Project Structure
+
+- `/src/components`: UI-only "dumb" components.
+- `/src/hooks`: Business logic and state management (`useCalculator`).
+- `/src/utils`: Pure utility functions for math and formatting.
+- `/src/data`: Constants and button configurations.
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to open an issue or submit a pull request for improvements or new features.
+
+---
+
+Built with ❤️ by [Antigravity](https://github.com/antigravity)
