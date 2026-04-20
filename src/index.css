@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6366f1;
+  --color-accent: #f43f5e;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  :root {
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.3);
+    --glass-shadow: rgba(0, 0, 0, 0.1);
+  }
+
+  .dark {
+    --glass-bg: rgba(15, 23, 42, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-shadow: rgba(0, 0, 0, 0.5);
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 transition-colors duration-300;
+  }
+
+  .dark body {
+    @apply bg-slate-950 text-slate-100;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply backdrop-blur-xl border border-[var(--glass-border)] bg-[var(--glass-bg)] shadow-2xl;
+  }
+
+  .glass-card {
+    @apply rounded-3xl overflow-hidden backdrop-blur-xl border border-[var(--glass-border)] bg-[var(--glass-bg)] shadow-2xl;
+  }
+
+  .btn-calc {
+    @apply flex items-center justify-center text-xl font-medium transition-all duration-200 rounded-2xl active:scale-95;
+  }
+
+  .bg-vibrant {
+    background: radial-gradient(circle at top left, #6366f1 0%, transparent 40%),
+                radial-gradient(circle at bottom right, #f43f5e 0%, transparent 40%),
+                radial-gradient(circle at center, #8b5cf6 0%, transparent 60%);
+    filter: blur(80px);
+    opacity: 0.15;
+    z-index: -1;
+    position: fixed;
+    inset: 0;
+  }
+
+  .dark .bg-vibrant {
+    opacity: 0.3;
+  }
+}
+
+/* Custom scrollbar for history */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  @apply bg-slate-700;
+}
